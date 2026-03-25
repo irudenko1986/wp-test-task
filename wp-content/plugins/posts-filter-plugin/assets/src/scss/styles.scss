@@ -38,13 +38,11 @@
   }
 
   p {
-    margin-top: auto; // прижимает дату вниз
+    margin-top: auto;
     font-size: 14px;
     color: #777;
   }
 }
-
-/* ================= MODAL ================= */
 
 .modal {
   position: fixed;
@@ -81,8 +79,6 @@
   }
 }
 
-/* ================= CLOSE BUTTON ================= */
-
 .modal-close {
   position: absolute;
   top: 12px;
@@ -104,8 +100,6 @@
     color: #fff;
   }
 }
-
-/* ================= READ MORE BUTTON ================= */
 
 .modal-link {
   display: inline-block;
