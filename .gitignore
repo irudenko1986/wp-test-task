@@ -1,0 +1,16 @@
+# WordPress core
+wp-admin/
+wp-includes/
+
+# uploads
+wp-content/uploads/
+
+# dependencies
+node_modules/
+
+# logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
