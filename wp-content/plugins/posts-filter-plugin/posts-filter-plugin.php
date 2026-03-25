@@ -5,8 +5,6 @@
 
 if (!defined('ABSPATH')) exit;
 
-// ↓↓↓ ВОТ ЗДЕСЬ ВСТАВЛЯЕШЬ ФУНКЦИЮ
-
 function posts_filter_shortcode($atts) {
 
     $atts = shortcode_atts([
@@ -78,7 +76,6 @@ function posts_filter_shortcode($atts) {
 
 add_shortcode('my_posts', 'posts_filter_shortcode');
 
-// подключение css
 function posts_filter_enqueue_assets() {
 
     wp_enqueue_script(

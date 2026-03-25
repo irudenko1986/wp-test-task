@@ -39,7 +39,6 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   });
 
-  // ESC закрытие
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {
       closeModal();
